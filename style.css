@@ -1,0 +1,163 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #f4f6f9;
+    color: #333333;
+    padding: 20px;
+    line-height: 1.6;
+}
+
+/* Header Styles */
+header {
+    background-color: #232f3e; /* Amazon Corporate Blue/Gray */
+    color: #ffffff;
+    padding: 20px;
+    border-radius: 6px;
+    margin-bottom: 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+header h1 {
+    font-size: 18pt;
+    font-weight: 600;
+    letter-spacing: -0.5px;
+}
+
+.metrics-summary {
+    background-color: #37475a;
+    padding: 8px 16px;
+    border-radius: 4px;
+    border-left: 4px solid #ff9900; /* Amazon Amber Accent */
+    font-weight: 600;
+}
+
+/* Control Panel Filters */
+.controls {
+    background-color: #ffffff;
+    padding: 15px;
+    border-radius: 6px;
+    margin-bottom: 20px;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.05);
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.controls label {
+    font-weight: 600;
+    color: #444444;
+}
+
+.controls select {
+    padding: 8px 12px;
+    border: 1px solid #cccccc;
+    border-radius: 4px;
+    font-size: 10pt;
+    outline: none;
+    cursor: pointer;
+    background-color: #fff;
+}
+
+.controls select:focus {
+    border-color: #ff9900;
+}
+
+/* Data Table Container */
+.table-container {
+    background-color: #ffffff;
+    border-radius: 6px;
+    overflow: hidden;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.06);
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    text-align: left;
+    font-size: 10.5pt;
+}
+
+th {
+    background-color: #eaeded;
+    color: #444444;
+    font-weight: 700;
+    padding: 14px 16px;
+    text-transform: uppercase;
+    font-size: 9pt;
+    letter-spacing: 0.5px;
+    border-bottom: 2px solid #d5dbdb;
+}
+
+td {
+    padding: 14px 16px;
+    border-bottom: 1px solid #e1e4e4;
+    vertical-align: middle;
+}
+
+/* Row Alerts based on Live Status */
+tr.delayed {
+    background-color: #fff9e6; /* Alert Amber Tint */
+}
+
+tr.critical {
+    background-color: #fdf2f2; /* Alert Severe Red Tint */
+}
+
+tr:hover {
+    background-color: #f8f9fa;
+}
+
+/* Operational Metrics Badges */
+.badge {
+    display: inline-block;
+    padding: 4px 8px;
+    border-radius: 4px;
+    font-size: 9pt;
+    font-weight: 700;
+    text-transform: uppercase;
+    text-align: center;
+}
+
+.badge.on-time {
+    background-color: #e6f4ea;
+    color: #137333;
+}
+
+.badge.delayed {
+    background-color: #fef7e0;
+    color: #b06000;
+}
+
+.badge.critical {
+    background-color: #fce8e6;
+    color: #c5221f;
+}
+
+/* Action Button Interactivity */
+button {
+    background-color: #ff9900;
+    color: #111111;
+    border: 1px solid #a88734;
+    padding: 6px 12px;
+    font-size: 9.5pt;
+    font-weight: 600;
+    border-radius: 4px;
+    cursor: pointer;
+    transition: background 0.2s ease;
+}
+
+button:hover {
+    background-color: #e68a00;
+}
+
+button:active {
+    background-color: #cd7b00;
+}

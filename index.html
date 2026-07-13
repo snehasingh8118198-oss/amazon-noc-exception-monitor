@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>NOC - Real-Time Exception Monitor</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>Amazon NOC - Operational Exception Feed</h1>
+        <div class="metrics-summary">
+            <p>Total Exceptions Active: <span id="total-exceptions">0</span></p>
+        </div>
+    </header>
+
+    <main>
+        <!-- Control Panel for Filters -->
+        <section class="controls">
+            <label for="statusFilter">Filter by Status:</label>
+            <select id="statusFilter">
+                <option value="all">All Shipments</option>
+                <option value="Delayed">Delayed Only</option>
+                <option value="Critical">Critical Exception</option>
+            </select>
+        </section>
+
+        <!-- Dynamic Table Grid -->
+        <section class="table-container">
+            <table>
+                <thead>
+                    <tr>
+                        <th>Shipment ID</th>
+                        <th>Carrier</th>
+                        <th>Route</th>
+                        <th>Type</th>
+                        <th>Status</th>
+                        <th>Exception Type</th>
+                        <th>Action</th>
+                    </tr>
+                </thead>
+                <tbody id="shipment-rows">
+                    <!-- JavaScript will inject rows here -->
+                </tbody>
+            </table>
+        </section>
+    </main>
+
+    <script src="app.js"></script>
+</body>
+</html>

@@ -1,0 +1,38 @@
+[
+  {
+    "id": "AZ-9842",
+    "carrier": "Apex Logistics",
+    "origin": "FC_LUCKNOW_LKO1",
+    "destination": "HUB_DELHI_DEL4",
+    "type": "Outbound",
+    "scheduled_departure": "14:00",
+    "actual_departure": "14:35",
+    "status": "Delayed",
+    "exception_type": "Carrier Delay",
+    "sla_impact": "High"
+  },
+  {
+    "id": "AZ-1102",
+    "carrier": "Swift Transport",
+    "origin": "VENDOR_MBD_01",
+    "destination": "FC_LUCKNOW_LKO1",
+    "type": "Inbound",
+    "scheduled_departure": "09:00",
+    "actual_departure": "09:05",
+    "status": "On-Time",
+    "exception_type": "None",
+    "sla_impact": "None"
+  },
+  {
+    "id": "AZ-5561",
+    "carrier": "LogiTrans India",
+    "origin": "FC_MUMBAI_BOM3",
+    "destination": "HUB_PUNE_PNQ1",
+    "type": "Outbound",
+    "scheduled_departure": "11:30",
+    "actual_departure": "--:--",
+    "status": "Critical",
+    "exception_type": "Weather Block",
+    "sla_impact": "Critical"
+  }
+]
